@@ -41,8 +41,8 @@ function Entry({ item, owner }) {
   const resolve = useAssetUrl()
   const links = item.links.filter((l) => l.label && isValidUrl(l.url))
   return (
-    <article className="grid gap-4 sm:grid-cols-[288px_1fr] sm:gap-8">
-      <Media path={item.media} alt={item.mediaAlt} />
+    <article className={item.media ? 'grid gap-4 sm:grid-cols-[288px_1fr] sm:gap-8' : undefined}>
+      {item.media && <Media path={item.media} alt={item.mediaAlt} />}
       <div className="min-w-0">
         <h3 className="text-lg leading-snug font-medium text-ink">
           {links[0] ? (
