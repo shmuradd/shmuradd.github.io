@@ -218,14 +218,14 @@
   "experience": [
     {
       "id": "bayraktar",
-      "title": "Electronics Systems Development Engineer, Intern",
+      "title": "Electronic System Development Engineer",
       "org": "Bayraktar Technologies Azerbaijan",
       "period": "Jul 2026–Aug 2026",
       "detail": "Designed UAV electronics from component selection and schematics to PCB development, prototyping, debugging, and system integration."
     },
     {
       "id": "abb",
-      "title": "Automation Engineer, Intern",
+      "title": "ICSS Engineer Intern",
       "org": "ABB Azerbaijan",
       "period": "Feb 2026–Apr 2026",
       "detail": "Configured and verified controllers on ABB System 800xA and Advant DCS, including control networks, OPC communication, and I/O checks. Studied safety systems and cause-and-effect logic."
