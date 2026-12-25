@@ -237,5 +237,56 @@
       "period": "Jun 2025–Dec 2025",
       "detail": "Helped install and maintain field automation equipment, and supported inspections and troubleshooting of control systems."
     }
+  ],
+  "awards": [
+    {
+      "id": "teknofest-istanbul",
+      "title": "Special Jury Award",
+      "org": "TEKNOFEST Istanbul, Turkey",
+      "period": "Sep 2025",
+      "detail": "Led a secure satellite communication project that placed ahead of more than 350 teams."
+    },
+    {
+      "id": "teknofest-trnc",
+      "title": "First Place, Tourism Technologies",
+      "org": "TEKNOFEST TRNC",
+      "period": "May 2025",
+      "detail": "Ranked ahead of more than 2,000 teams."
+    },
+    {
+      "id": "elachi",
+      "title": "Elachi Scholarship",
+      "org": "PASHA Holding",
+      "period": "2025",
+      "detail": "Awarded for academic excellence."
+    },
+    {
+      "id": "ugrad",
+      "title": "Global UGRAD Program",
+      "org": "Exchange scholarship to study in the United States",
+      "period": "2024–2025",
+      "detail": ""
+    },
+    {
+      "id": "daad",
+      "title": "DAAD HSK Scholarship",
+      "org": "Summer language course at Martin Luther University, Germany",
+      "period": "2024",
+      "detail": ""
+    },
+    {
+      "id": "latvia",
+      "title": "Latvian State Scholarship",
+      "org": "Summer school at Riga Technical University, Latvia",
+      "period": "2023",
+      "detail": ""
+    },
+    {
+      "id": "abb-hackathon",
+      "title": "Winner, 4th ABB Hackathon Startup Challenge",
+      "org": "Baku, Azerbaijan",
+      "period": "2023",
+      "detail": "Led a team of four that built a system to simplify mortgage loan approval."
+    }
   ]
 }
