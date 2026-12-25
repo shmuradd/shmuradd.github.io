@@ -1,4 +1,5 @@
 import { useAssetUrl } from '../lib/content'
+import Awards from './Awards'
 import EntryList from './EntryList'
 import Hero from './Hero'
 import Nav from './Nav'
@@ -7,7 +8,7 @@ import Updates from './Updates'
 
 export default function Site({ content }) {
   const resolve = useAssetUrl()
-  const { profile, updates, research, projects, education, experience } = content
+  const { profile, updates, research, projects, education, experience, awards = [] } = content
   const cv = profile.links.find((l) => l.label.trim().toLowerCase() === 'cv')?.url
   const hasEducation = education.length + profile.languages.length > 0
 
@@ -18,6 +19,7 @@ export default function Site({ content }) {
     research.length > 0 && { label: 'Research', href: '#research' },
     projects.length > 0 && { label: 'Projects', href: '#projects' },
     experience.length > 0 && { label: 'Experience', href: '#experience' },
+    awards.length > 0 && { label: 'Awards', href: '#awards' },
     hasEducation && { label: 'Education', href: '#education' },
     cv && { label: 'CV', href: resolve(cv), external: true },
   ].filter(Boolean)
@@ -45,6 +47,11 @@ export default function Site({ content }) {
         {experience.length > 0 && (
           <Section id="experience" title="Experience">
             <Timeline items={experience} />
+          </Section>
+        )}
+        {awards.length > 0 && (
+          <Section id="awards" title="Awards">
+            <Awards items={awards} />
           </Section>
         )}
         {hasEducation && (
