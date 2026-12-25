@@ -86,24 +86,6 @@
       "mediaAlt": "Illustration of a pipeline whose measured pressure drops below the predicted line at a leak"
     },
     {
-      "id": "cytology",
-      "title": "Computer Vision for Cervical Cytology",
-      "authors": "",
-      "venue": "Ongoing research, Columbia University",
-      "badge": "",
-      "categories": [],
-      "links": [],
-      "bibtex": "",
-      "description": "Deep learning models that read Pap smear images for cervical cancer screening, built in Python and PyTorch.",
-      "tags": [
-        "Computer Vision",
-        "Medical Imaging",
-        "PyTorch"
-      ],
-      "media": "assets/media/cytology.svg",
-      "mediaAlt": "Illustration of cells with one marked by a detection box"
-    },
-    {
       "id": "fault-detection",
       "title": "Data-Driven Fault Detection in Industrial Processes",
       "authors": "Murad Sharifov",
