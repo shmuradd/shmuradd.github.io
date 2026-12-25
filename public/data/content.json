@@ -176,8 +176,8 @@
         "PLC/SCADA",
         "ABB System 800xA"
       ],
-      "media": "",
-      "mediaAlt": "",
+      "media": "assets/media/uav-sim.mp4",
+      "mediaAlt": "Simulated quadrotor following a figure-eight path under feedback control",
       "links": [],
       "bibtex": ""
     }
@@ -187,38 +187,45 @@
       "id": "columbia",
       "title": "M.S. in Artificial Intelligence",
       "org": "Columbia University",
-      "period": "2026–2027",
-      "detail": "Inaugural cohort. Concentration in Robotics & Perception."
+      "period": "Aug 2026–Dec 2027 (expected)",
+      "detail": "Concentration in Robotics & Perception. Inaugural cohort."
     },
     {
       "id": "bhos",
       "title": "B.S. in Process Automation Engineering",
       "org": "Baku Higher Oil School",
-      "period": "",
-      "detail": "Full scholarship."
+      "period": "Sep 2021–Jul 2026",
+      "detail": "GPA: 94.93/100. Full scholarship."
+    },
+    {
+      "id": "uncg",
+      "title": "Exchange Semester in Computer Science",
+      "org": "University of North Carolina at Greensboro",
+      "period": "Jan 2025–May 2025",
+      "detail": "GPA: 4.0/4.0. Global UGRAD scholarship."
     }
   ],
   "experience": [
     {
       "id": "bayraktar",
-      "title": "UAV Electronics & Communications",
+      "title": "Electronics Systems Development Engineer, Intern",
       "org": "Bayraktar Technologies Azerbaijan",
-      "period": "",
-      "detail": ""
+      "period": "Jul 2026–Aug 2026",
+      "detail": "Designed UAV electronics from component selection and schematics to PCB development, prototyping, debugging, and system integration."
     },
     {
       "id": "abb",
-      "title": "Industrial Automation",
+      "title": "Automation Engineer, Intern",
       "org": "ABB Azerbaijan",
-      "period": "",
-      "detail": "ABB System 800xA."
+      "period": "Feb 2026–Apr 2026",
+      "detail": "Configured and verified controllers on ABB System 800xA and Advant DCS, including control networks, OPC communication, and I/O checks. Studied safety systems and cause-and-effect logic."
     },
     {
       "id": "socar",
-      "title": "Process Automation Engineering",
+      "title": "Process Automation Engineer, Intern",
       "org": "SOCAR Gas Export Department",
-      "period": "",
-      "detail": ""
+      "period": "Jun 2025–Dec 2025",
+      "detail": "Helped install and maintain field automation equipment, and supported inspections and troubleshooting of control systems."
     }
   ]
 }
