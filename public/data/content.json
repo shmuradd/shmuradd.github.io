@@ -5,7 +5,7 @@
     "tagline": "M.S. in Artificial Intelligence, Columbia University",
     "emailUser": "ms7679",
     "emailDomain": "columbia.edu",
-    "photo": "",
+    "photo": "assets/media/profile-my2lt1ne.jpg",
     "photoAlt": "Portrait of Murad Sharifov",
     "bio": [
       "I am an M.S. in Artificial Intelligence candidate at Columbia University (2026–2027, inaugural cohort), concentrating in Robotics & Perception. My current research is in computer vision for medical imaging: I work on deep learning models that read Pap smear images for cervical cancer screening, using Python and PyTorch.",
