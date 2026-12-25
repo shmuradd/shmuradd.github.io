@@ -147,9 +147,9 @@ function EntriesPanel({ draft, patch, addFile, field, title, noun }) {
 const NEW_ROLE = { title: '', org: '', period: '', detail: '' }
 
 export function ExperiencePanel({ draft, patch }) {
-  const form = (item, change) => (
+  const form = (item, change, titleLabel = 'Role or degree') => (
     <>
-      <TextField label="Role or degree" value={item.title} onChange={(title) => change({ title })} />
+      <TextField label={titleLabel} value={item.title} onChange={(title) => change({ title })} />
       <TextField label="Organization" value={item.org} onChange={(org) => change({ org })} />
       <TextField label="Dates" hint="For example, Jun 2025–Aug 2025. Hidden if empty." value={item.period} onChange={(period) => change({ period })} />
       <TextField label="Details" hint={FORMAT_HINT} rows={3} value={item.detail} onChange={(detail) => change({ detail })} />
@@ -159,10 +159,13 @@ export function ExperiencePanel({ draft, patch }) {
   return (
     <div className="space-y-10">
       <ListEditor title="Experience" noun="role" items={draft.experience} create={NEW_ROLE} summary={summary} onChange={(experience) => patch({ experience })}>
-        {form}
+        {(item, change) => form(item, change)}
+      </ListEditor>
+      <ListEditor title="Awards" noun="award" items={draft.awards ?? []} create={NEW_ROLE} summary={summary} onChange={(awards) => patch({ awards })}>
+        {(item, change) => form(item, change, 'Award')}
       </ListEditor>
       <ListEditor title="Education" noun="degree" items={draft.education} create={NEW_ROLE} summary={summary} onChange={(education) => patch({ education })}>
-        {form}
+        {(item, change) => form(item, change)}
       </ListEditor>
     </div>
   )

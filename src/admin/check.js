@@ -33,7 +33,7 @@ export function checkContent(content) {
       checkText(item.title || name, item.description)
     })
   }
-  for (const item of [...content.experience, ...content.education]) {
+  for (const item of [...content.experience, ...(content.awards ?? []), ...content.education]) {
     if (!item.title.trim()) errors.push('Experience: an entry has no title')
     checkText(item.title || 'Experience', item.detail)
   }
