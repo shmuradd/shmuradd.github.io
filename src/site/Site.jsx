@@ -9,7 +9,7 @@ export default function Site({ content }) {
   const resolve = useAssetUrl()
   const { profile, updates, research, projects, education, experience } = content
   const cv = profile.links.find((l) => l.label.trim().toLowerCase() === 'cv')?.url
-  const hasTimeline = education.length + experience.length > 0
+  const hasEducation = education.length + profile.languages.length > 0
 
   // Empty sections disappear from both the page and the navigation.
   const nav = [
@@ -17,7 +17,8 @@ export default function Site({ content }) {
     updates.length > 0 && { label: 'Updates', href: '#updates' },
     research.length > 0 && { label: 'Research', href: '#research' },
     projects.length > 0 && { label: 'Projects', href: '#projects' },
-    hasTimeline && { label: 'Experience', href: '#experience' },
+    experience.length > 0 && { label: 'Experience', href: '#experience' },
+    hasEducation && { label: 'Education', href: '#education' },
     cv && { label: 'CV', href: resolve(cv), external: true },
   ].filter(Boolean)
 
@@ -41,9 +42,19 @@ export default function Site({ content }) {
             <EntryList items={projects} owner={profile.name} filterable />
           </Section>
         )}
-        {hasTimeline && (
-          <Section id="experience" title="Experience and education">
-            <Timeline education={education} experience={experience} languages={profile.languages} />
+        {experience.length > 0 && (
+          <Section id="experience" title="Experience">
+            <Timeline items={experience} />
+          </Section>
+        )}
+        {hasEducation && (
+          <Section id="education" title="Education">
+            <Timeline items={education} />
+            {profile.languages.length > 0 && (
+              <p className="mt-8">
+                <span className="font-medium text-ink">Languages:</span> {profile.languages.join(', ')}
+              </p>
+            )}
           </Section>
         )}
       </main>
