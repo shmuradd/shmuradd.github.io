@@ -8,16 +8,33 @@
     "photo": "",
     "photoAlt": "Portrait of Murad Sharifov",
     "bio": [
-      "I am an M.S. in Artificial Intelligence candidate at Columbia University (2026–2027, inaugural cohort), concentrating in Robotics & Perception, and a Graduate Research Assistant at Columbia's PRAISE Lab, where I work on vision models for automated cervical cytology.",
-      "Previously, I earned a B.S. in Process Automation Engineering at Baku Higher Oil School on a full scholarship, and worked on UAV electronics and communications and on industrial automation systems. Outside of work, I enjoy [add a hobby or interest here]."
+      "I am an M.S. in Artificial Intelligence candidate at Columbia University (2026–2027, inaugural cohort), concentrating in Robotics & Perception. My current research is in computer vision for medical imaging: I work on deep learning models that read Pap smear images for cervical cancer screening, using Python and PyTorch.",
+      "Previously, I earned a B.S. in Process Automation Engineering at Baku Higher Oil School on a full scholarship, and worked on UAV electronics and communications and on industrial automation systems. Outside of work, I photograph sunrises around New York, swim, cook plov, and take apart broken electronics to find out what went wrong."
     ],
     "links": [
-      { "label": "CV", "url": "" },
-      { "label": "GitHub", "url": "" },
-      { "label": "LinkedIn", "url": "https://linkedin.com/in/murad-sharifov" },
-      { "label": "Google Scholar", "url": "" }
+      {
+        "label": "CV",
+        "url": ""
+      },
+      {
+        "label": "GitHub",
+        "url": ""
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/murad-sharifov"
+      },
+      {
+        "label": "Google Scholar",
+        "url": ""
+      }
     ],
-    "languages": ["English", "Azerbaijani", "Turkish", "German (B1)"]
+    "languages": [
+      "English",
+      "Azerbaijani",
+      "Turkish",
+      "German (B1)"
+    ]
   },
   "seo": {
     "description": "Murad Sharifov is an M.S. in Artificial Intelligence candidate at Columbia University working on robotics, perception, and fault detection.",
@@ -25,9 +42,9 @@
   },
   "updates": [
     {
-      "id": "praise-lab",
+      "id": "cytology-research",
       "date": "Fall 2026",
-      "text": "Joined the PRAISE Lab at Columbia University as a Graduate Research Assistant working on automated cervical cytology vision models."
+      "text": "Started research at Columbia University on computer vision models for cervical cytology."
     },
     {
       "id": "columbia-start",
@@ -35,39 +52,109 @@
       "text": "Started the inaugural M.S. in Artificial Intelligence program at Columbia University (Robotics & Perception)."
     },
     {
-      "id": "kf-lstm-draft",
+      "id": "fault-detection-draft",
       "date": "2026",
-      "text": "Developing a Kalman Filter + LSTM (KF-LSTM) fault detection manuscript with split-conformal calibration for the Tennessee Eastman Process."
+      "text": "Working on a manuscript on data-driven fault detection, tested on the Tennessee Eastman Process."
     }
   ],
   "research": [
     {
-      "id": "cytology",
-      "title": "Automated Cervical Cytology Analysis",
-      "authors": "Murad Sharifov",
-      "venue": "PRAISE Lab, Columbia University",
+      "id": "pipeline-digital-twin",
+      "title": "Digital twin-based residual analysis for leak detection and localization in high-pressure gas pipelines",
+      "authors": "Murad Sharifov, Naila Allahverdiyeva",
+      "venue": "International Conference on Computer Sciences (IHCONCS 2026)",
       "badge": "",
-      "description": "Computer vision models for medical imaging in cervical cytology, built in PyTorch.",
-      "categories": ["Computer Vision"],
-      "tags": ["Medical Imaging", "PyTorch"],
-      "media": "assets/media/cytology.svg",
-      "mediaAlt": "Illustration of cells with one marked by a detection box",
-      "links": [],
-      "bibtex": ""
+      "categories": [],
+      "links": [
+        {
+          "label": "Proceedings",
+          "url": "https://ihconcs.org/IHCONCS_2026_Proceedings_Book.pdf"
+        },
+        {
+          "label": "Conference",
+          "url": "https://ihconcs.org/past.html"
+        }
+      ],
+      "bibtex": "@inproceedings{sharifov2026digitaltwin,\n  title     = {Digital twin-based residual analysis for leak detection and localization in high-pressure gas pipelines},\n  author    = {Sharifov, Murad and Allahverdiyeva, Naila},\n  booktitle = {International Conference on Computer Sciences (IHCONCS 2026)},\n  year      = {2026}\n}",
+      "description": "Compares measurements with a digital twin of the pipeline to detect a leak and estimate where it is.",
+      "tags": [
+        "Digital Twin",
+        "Leak Detection",
+        "MATLAB"
+      ],
+      "media": "assets/media/pipeline.svg",
+      "mediaAlt": "Illustration of a pipeline whose measured pressure drops below the predicted line at a leak"
     },
     {
-      "id": "kf-lstm",
-      "title": "Kalman Filter + LSTM Fault Detection with Split-Conformal Calibration",
-      "authors": "Murad Sharifov",
-      "venue": "Research manuscript, in preparation",
+      "id": "cytology",
+      "title": "Computer Vision for Cervical Cytology",
+      "authors": "",
+      "venue": "Ongoing research, Columbia University",
       "badge": "",
-      "description": "Fault detection on the Tennessee Eastman Process, combining a Kalman filter with an LSTM and calibrating the detection threshold by split-conformal prediction.",
-      "categories": ["Robotics & Control"],
-      "tags": ["Time Series", "PyTorch"],
-      "media": "assets/media/kf-lstm.svg",
-      "mediaAlt": "Illustration of a filtered signal leaving its calibrated band when a fault begins",
+      "categories": [],
       "links": [],
-      "bibtex": ""
+      "bibtex": "",
+      "description": "Deep learning models that read Pap smear images for cervical cancer screening, built in Python and PyTorch.",
+      "tags": [
+        "Computer Vision",
+        "Medical Imaging",
+        "PyTorch"
+      ],
+      "media": "assets/media/cytology.svg",
+      "mediaAlt": "Illustration of cells with one marked by a detection box"
+    },
+    {
+      "id": "fault-detection",
+      "title": "Data-Driven Fault Detection in Industrial Processes",
+      "authors": "Murad Sharifov",
+      "venue": "Manuscript in preparation",
+      "badge": "",
+      "categories": [],
+      "links": [],
+      "bibtex": "",
+      "description": "Learning normal plant behavior from sensor time series to detect faults, tested on the Tennessee Eastman Process.",
+      "tags": [
+        "Time Series",
+        "Fault Detection",
+        "PyTorch"
+      ],
+      "media": "assets/media/kf-lstm.svg",
+      "mediaAlt": "Illustration of a filtered signal leaving its normal band when a fault begins"
+    },
+    {
+      "id": "underwater-drone",
+      "title": "Optimizing Mechanical Efficiency in Autonomous Underwater Drones for Enhanced Water Body Measurements: A Helicoid-Enhanced Design Approach",
+      "authors": "Murad Sharifov, Nigar Sadigli",
+      "venue": "Scientific Conference Dedicated to Heydar Aliyev's 101st Anniversary, Baku, 2024",
+      "badge": "",
+      "categories": [],
+      "links": [],
+      "bibtex": "",
+      "description": "Hull, propeller, and sensor design for a drone that measures water quality at depths of up to 20 meters.",
+      "tags": [
+        "Underwater Robotics",
+        "CAD",
+        "Sensors"
+      ],
+      "media": "assets/media/underwater-drone.svg",
+      "mediaAlt": "Illustration of an underwater drone with a four-blade propeller taking measurements at depth"
+    },
+    {
+      "id": "personalized-learning",
+      "title": "The Usage of Gamification and Artificial Intelligence in Personalized Learning",
+      "authors": "Murad Sharifov, Ravan Khidirov",
+      "venue": "Scientific Conference Dedicated to Heydar Aliyev's 100th Anniversary, Baku, 2023",
+      "badge": "",
+      "categories": [],
+      "links": [],
+      "bibtex": "",
+      "description": "A web platform that uses games and chatbots to adapt learning to each student.",
+      "tags": [
+        "AI in Education",
+        "Web"
+      ],
+      "media": "assets/media/personalized-learning.svg",
+      "mediaAlt": "Illustration of a learning path that branches to suit a student"
     }
   ],
   "projects": [
@@ -78,8 +165,15 @@
       "venue": "M.S. coursework, Columbia University",
       "badge": "",
       "description": "Coursework in robot kinematics and visual perception, implemented in Python, C++, and MATLAB.",
-      "categories": ["Robotics & Control", "Computer Vision"],
-      "tags": ["Python", "C++", "MATLAB"],
+      "categories": [
+        "Robotics & Control",
+        "Computer Vision"
+      ],
+      "tags": [
+        "Python",
+        "C++",
+        "MATLAB"
+      ],
       "media": "assets/media/kinematics.svg",
       "mediaAlt": "Illustration of a jointed robot arm reaching a target seen by a camera",
       "links": [],
@@ -92,8 +186,14 @@
       "venue": "Bayraktar Technologies Azerbaijan and ABB (System 800xA)",
       "badge": "",
       "description": "UAV electronics and communications work, and industrial control with PLC/SCADA systems on ABB System 800xA.",
-      "categories": ["Embedded & Systems", "Robotics & Control"],
-      "tags": ["PLC/SCADA", "ABB System 800xA"],
+      "categories": [
+        "Embedded & Systems",
+        "Robotics & Control"
+      ],
+      "tags": [
+        "PLC/SCADA",
+        "ABB System 800xA"
+      ],
       "media": "assets/media/uav-automation.svg",
       "mediaAlt": "Illustration of a quadrotor beside a feedback control loop",
       "links": [],
@@ -117,13 +217,6 @@
     }
   ],
   "experience": [
-    {
-      "id": "praise",
-      "title": "Graduate Research Assistant",
-      "org": "PRAISE Lab, Columbia University",
-      "period": "Fall 2026–present",
-      "detail": "Vision models for automated cervical cytology."
-    },
     {
       "id": "bayraktar",
       "title": "UAV Electronics & Communications",
