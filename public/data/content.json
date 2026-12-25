@@ -68,22 +68,22 @@
       "links": [
         {
           "label": "Proceedings",
-          "url": "https://ihconcs.org/IHCONCS_2026_Proceedings_Book.pdf"
+          "url": "https://ihconcs.org/IHCONCS_2026_Proceedings_Book.pdf#page=65"
         },
         {
           "label": "Conference",
           "url": "https://ihconcs.org/past.html"
         }
       ],
-      "bibtex": "@inproceedings{sharifov2026digitaltwin,\n  title     = {Digital twin-based residual analysis for leak detection and localization in high-pressure gas pipelines},\n  author    = {Sharifov, Murad and Allahverdiyeva, Naila},\n  booktitle = {International Conference on Computer Sciences (IHCONCS 2026)},\n  year      = {2026}\n}",
+      "bibtex": "@inproceedings{sharifov2026digitaltwin,\n  title     = {Digital twin-based residual analysis for leak detection and localization in high-pressure gas pipelines},\n  author    = {Sharifov, Murad and Allahverdiyeva, Naila},\n  booktitle = {International Conference on Computer Sciences (IHCONCS 2026)},\n  pages     = {40--48},\n  year      = {2026}\n}",
       "description": "Compares measurements with a digital twin of the pipeline to detect a leak and estimate where it is.",
       "tags": [
         "Digital Twin",
         "Leak Detection",
         "MATLAB"
       ],
-      "media": "assets/media/pipeline.svg",
-      "mediaAlt": "Illustration of a pipeline whose measured pressure drops below the predicted line at a leak"
+      "media": "assets/media/pipeline-leak.png",
+      "mediaAlt": "Plot of outlet mass flow over time: the measured flow drops away from the digital twin prediction when a leak begins"
     },
     {
       "id": "fault-detection",
@@ -100,8 +100,8 @@
         "Fault Detection",
         "PyTorch"
       ],
-      "media": "assets/media/kf-lstm.svg",
-      "mediaAlt": "Illustration of a filtered signal leaving its normal band when a fault begins"
+      "media": "assets/media/tep-fault.png",
+      "mediaAlt": "Heat map of 52 Tennessee Eastman process variables, which deviate strongly after a fault begins at hour 8"
     },
     {
       "id": "underwater-drone",
@@ -118,8 +118,8 @@
         "CAD",
         "Sensors"
       ],
-      "media": "assets/media/underwater-drone.svg",
-      "mediaAlt": "Illustration of an underwater drone with a four-blade propeller taking measurements at depth"
+      "media": "assets/media/underwater-cad.jpg",
+      "mediaAlt": "CAD render of the underwater drone with its helicoid drive and internal components"
     },
     {
       "id": "personalized-learning",
@@ -135,8 +135,8 @@
         "AI in Education",
         "Web"
       ],
-      "media": "assets/media/personalized-learning.svg",
-      "mediaAlt": "Illustration of a learning path that branches to suit a student"
+      "media": "",
+      "mediaAlt": ""
     }
   ],
   "projects": [
@@ -156,8 +156,8 @@
         "C++",
         "MATLAB"
       ],
-      "media": "assets/media/kinematics.svg",
-      "mediaAlt": "Illustration of a jointed robot arm reaching a target seen by a camera",
+      "media": "assets/media/kuka-ik.mp4",
+      "mediaAlt": "Simulated KUKA robot arm following a closed path using inverse kinematics",
       "links": [],
       "bibtex": ""
     },
@@ -176,8 +176,8 @@
         "PLC/SCADA",
         "ABB System 800xA"
       ],
-      "media": "assets/media/uav-automation.svg",
-      "mediaAlt": "Illustration of a quadrotor beside a feedback control loop",
+      "media": "",
+      "mediaAlt": "",
       "links": [],
       "bibtex": ""
     }
