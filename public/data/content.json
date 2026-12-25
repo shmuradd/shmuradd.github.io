@@ -110,8 +110,13 @@
       "venue": "Scientific Conference Dedicated to Heydar Aliyev's 101st Anniversary, Baku, 2024",
       "badge": "",
       "categories": [],
-      "links": [],
-      "bibtex": "",
+      "links": [
+        {
+          "label": "Proceedings",
+          "url": "https://bhos.edu.az/kcfinder/upload/files/BHOS_Conference_Thesis_2024_17x24sm_for_web.pdf#page=701"
+        }
+      ],
+      "bibtex": "@inproceedings{sharifov2024underwater,\n  title     = {Optimizing Mechanical Efficiency in Autonomous Underwater Drones for Enhanced Water Body Measurements: A Helicoid-Enhanced Design Approach},\n  author    = {Sharifov, Murad and Sadigli, Nigar},\n  booktitle = {5th International Scientific Conference of Students and Young Researchers},\n  publisher = {Baku Higher Oil School},\n  address   = {Baku},\n  pages     = {700--704},\n  year      = {2024}\n}",
       "description": "Hull, propeller, and sensor design for a drone that measures water quality at depths of up to 20 meters.",
       "tags": [
         "Underwater Robotics",
@@ -128,8 +133,13 @@
       "venue": "Scientific Conference Dedicated to Heydar Aliyev's 100th Anniversary, Baku, 2023",
       "badge": "",
       "categories": [],
-      "links": [],
-      "bibtex": "",
+      "links": [
+        {
+          "label": "Proceedings",
+          "url": "https://www.bhos.edu.az/kcfinder/upload/files/Tezisler_2023_17x24sm_Final_Version_.pdf#page=112"
+        }
+      ],
+      "bibtex": "@inproceedings{sharifov2023gamification,\n  title     = {The Usage of Gamification and Artificial Intelligence in Personalized Learning},\n  author    = {Sharifov, Murad and Khidirov, Ravan},\n  booktitle = {4th International Scientific Conference of Students and Young Researchers},\n  publisher = {Baku Higher Oil School},\n  address   = {Baku},\n  pages     = {111--112},\n  year      = {2023}\n}",
       "description": "A web platform that uses games and chatbots to adapt learning to each student.",
       "tags": [
         "AI in Education",
